@@ -1,0 +1,15 @@
+HỆ THỐNG QUẢN LÝ GIAO HÀNG ONLINE
+
+Loại hệ thống thông tin phù hợp: MIS (Management Information System) kết hợp DSS (Decision Support System)
+Giải thích:
+
+- MIS giúp doanh nghiệp theo dõi, cập nhật và quản lý đơn hàng, trạng thái giao hàng hằng ngày (báo cáo, thống kê, hiệu suất).
+- DSS hỗ trợ ra quyết định trong việc phân tích tuyến đường và tối ưu hóa vận chuyển, giúp tiết kiệm chi phí và thời gian giao hàng.
+- Do đó, hệ thống phù hợp là MIS + DSS tích hợp, phục vụ cả quản lý và hỗ trợ ra quyết định.
+
+Mô hình phát triển phần mềm thích hợp: Agile (phát triển linh hoạt)
+Giải thích:
+
+- Hệ thống logistics thường thay đổi liên tục (tuyến đường, chính sách, công nghệ định vị, nhu cầu khách hàng).
+- Agile cho phép phát triển theo từng vòng lặp, dễ dàng cập nhật và mở rộng tính năng mới (ví dụ: theo dõi GPS, tối ưu AI).
+- Tăng khả năng phản hồi nhanh với yêu cầu thực tế của doanh nghiệp và người dùng.

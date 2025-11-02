@@ -1,0 +1,73 @@
+STAKEHOLDERS - HỆ THỐNG E-LEARNING
+
+| Stakeholder                         | Vai trò                                                 | Nguồn yêu cầu                                     |
+|-------------------------------------|---------------------------------------------------------|---------------------------------------------------|
+| Học viên (Student)                  | Người đăng ký, học và làm bài kiểm tra                  | Muốn học online, truy cập bài giảng mọi lúc       |
+| Giảng viên (Instructor)             | Người tạo, chỉnh sửa, và quản lý khóa học               | Muốn đăng tải bài giảng, xem tiến độ học viên     |
+| Quản trị viên (Admin)               | Quản lý người dùng, khóa học, và nội dung hệ thống      | Muốn đảm bảo hệ thống vận hành ổn định và bảo mật |
+| Bộ phận hỗ trợ (Support)            | Giải đáp thắc mắc, hỗ trợ kỹ thuật cho người dùng       | Muốn có công cụ hỗ trợ, chat hoặc ticket nhanh    |
+| Khách truy cập (Guest)              | Người chưa đăng ký, chỉ xem thông tin khóa học cơ bản   | Muốn xem thử nội dung trước khi đăng ký           |
+| Nhà phát triển (Developer)          | Thiết kế và bảo trì hệ thống                            | Muốn có yêu cầu rõ ràng và tài liệu kỹ thuật      |
+| Chủ sở hữu hệ thống (Owner)         | Người đầu tư, quản lý tổng thể                          | Muốn theo dõi báo cáo, lợi nhuận và người dùng    |
+| Đối tác thanh toán (Payment Gateway)| Cung cấp dịch vụ thanh toán trực tuyến                  | Muốn hệ thống tích hợp đúng quy chuẩn bảo mật     |
+
+
+YÊU CẦU HỆ THỐNG E-LEARNING
+I. YÊU CẦU CHỨC NĂNG (FUNCTIONAL REQUIREMENTS)
+
+1. Quản lý tài khoản người dùng
+   - Đăng ký, đăng nhập, quên mật khẩu
+   - Cập nhật thông tin cá nhân
+   - Phân quyền: học viên, giảng viên, quản trị viên
+
+2. Quản lý khóa học
+   - Giảng viên tạo mới, chỉnh sửa, hoặc xóa khóa học
+   - Học viên xem danh sách khóa học, đăng ký khóa học
+   - Quản trị viên phê duyệt hoặc ẩn khóa học vi phạm
+
+3. Học tập và nội dung bài giảng
+   - Học viên truy cập bài giảng video, tài liệu PDF, quiz
+   - Hệ thống lưu tiến độ học và điểm bài kiểm tra
+   - Giảng viên thêm hoặc cập nhật nội dung học tập
+
+4. Thanh toán khóa học
+   - Hỗ trợ thanh toán qua VNPay, Momo, hoặc thẻ ngân hàng
+   - Xác nhận giao dịch và cấp quyền truy cập sau khi thanh toán
+
+5. Diễn đàn & Hỏi đáp
+   - Học viên đặt câu hỏi, bình luận trong từng khóa học
+   - Giảng viên phản hồi, giải đáp thắc mắc
+
+6. Thống kê & Báo cáo
+   - Học viên xem tiến độ học của bản thân
+   - Giảng viên xem số lượng học viên, bài nộp
+   - Quản trị viên xem doanh thu, khóa học, người dùng
+
+
+II. YÊU CẦU PHI CHỨC NĂNG (NON-FUNCTIONAL REQUIREMENTS)
+
+1. Hiệu năng (Performance)
+   - Hệ thống phải tải trang trong < 3 giây với kết nối ổn định
+   - Hỗ trợ tối thiểu 500 người dùng truy cập đồng thời
+
+2. Bảo mật (Security)
+   - Mã hóa mật khẩu người dùng (bcrypt/sha256)
+   - Hỗ trợ xác thực hai bước (2FA)
+   - Bảo mật giao dịch qua HTTPS
+
+3. Tính khả dụng (Availability)
+   - Hệ thống hoạt động tối thiểu 99.5% uptime/tháng
+   - Có cơ chế sao lưu dữ liệu hằng ngày
+
+4. Khả năng mở rộng (Scalability)
+   - Dễ dàng mở rộng thêm server khi lượng người dùng tăng
+   - Có thể tích hợp thêm cổng thanh toán hoặc module học mới
+
+5. Trải nghiệm người dùng (Usability)
+   - Giao diện thân thiện, dễ dùng trên cả PC và mobile
+   - Hỗ trợ ngôn ngữ tiếng Việt và tiếng Anh
+
+6. Bảo trì & cập nhật (Maintainability)
+   - Code được chú thích rõ ràng, có tài liệu kỹ thuật
+   - Dễ dàng nâng cấp tính năng và sửa lỗi
+
